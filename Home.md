@@ -95,8 +95,7 @@ _You have arrived at the end of the section. [Return to top](#unigetui)_
 <br><br>
 
 
-<div id="translating-wingetui"></div>
-
+###### Translating WingetUI
 # Translating UniGetUI
 Since UniGetUI is an app that wants to reach every single person in the world running Windows 11, on issue [#67](https://github.com/marticliment/UniGetUI/issues/67) it was requested to add this feature. And here we are. On this page you will find useful information about how does the UniGetUI translation program works and how to participate on it, because anyone can contribute here!
 
