@@ -108,15 +108,16 @@ You can check the supported languages [here](#supported-languages). If you want 
 The method UniGetUI uses to translate the UI is based on JSONs, containing a reference sentence and a translated sentence. Every language file codes for a different language, and every language is stored on one single file. If a translation is missing, the program will fallback to English, providing always a readable UI for everyone. Those language files need to be registered to be used, and this is done in [languages.py](https://github.com/marticliment/UniGetUI/blob/main/unigetui/languages.py).
 
 ## Contributing
-#### ⚠️ We have moved to from https://app.tolgee.io to https://tolgee.marticliment.com ⚠️
 Either if you want to update an already existing language or you want to create a new one, the steps are the same:
-1. Log in or create an account in [Tolgee](https://tolgee.marticliment.com/projects/). You can log in with GitHub, if you prefer.
+1. Log in or create an account in [https://tolgee.marticliment.com](https://tolgee.marticliment.com/projects/). You can log in with GitHub, if you prefer.
 
 ![image](https://user-images.githubusercontent.com/53119851/172662695-2842c827-6a03-482a-9264-c17c31382251.png)
 
-2. E-mail me to [marticlilop@gmail.com](mailto:marticlilop@gmail.com) with the following information: the mail you used for registration and the languages where you are willing to contribute.
+2. E-mail me to **marticlilop _(at)_ gmail.com** with the following information: 
+ - The mail you used for registration (If you logged in with GitHub this will be your GitHub's email) 
+ - The language(s) where you are willing to contribute.
 
-3. I'll accept you (or not hehe) and you'll find the UniGetUI project in your [Tolgee Dashboard](https://tolgee.marticliment.com/projects/)
+3. I'll accept you (or not hehehe) and you'll find the UniGetUI project in your [Tolgee Dashboard](https://tolgee.marticliment.com/projects/)
 ![image](https://user-images.githubusercontent.com/53119851/172662758-a5b766d2-81cc-454b-90fb-f3abf6def65e.png)
 
 4. Now select the language you want to translate
@@ -125,14 +126,14 @@ Either if you want to update an already existing language or you want to create 
 5. To make things easier, you can filter the untranslated strings
 ![image](https://user-images.githubusercontent.com/53119851/172664131-a79ed8a5-4c2f-4b2d-823c-bdfb142ec48c.png)
 
-6. You can then start translating. The changes will be included with the next UniGetUI release.
+6. You can then start translating. Updated translations are pulled every 24h, so changes should be effective 24/48h after updating translations on Tolgee.
 ![image](https://user-images.githubusercontent.com/53119851/172664301-1935d61f-ed16-47e9-98e4-860eab4e13a8.png)
 
 ## Rules
 
  - Make sure **not to modify the original strings**. If this happened the translation wouldn't work at all.
  - Make sure to add any final stop/colon/semicolon/hyphen/etc.
- - Make sure to add the {0} symbols, since they code for variable values
+ - Make sure to add the `{0}` and/or `{text}` symbols without translating them, since they code for variable values
 
 ## Supported languages  
 
