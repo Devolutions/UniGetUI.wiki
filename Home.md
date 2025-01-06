@@ -21,7 +21,6 @@ AppGet was supported in release 0.3, but since that project has been discontinue
     - [Running the source code](https://marticliment.com/unigetui/help/build-overview/#run-source)
     - [Building UniGetUI from source](https://marticliment.com/unigetui/help/build-overview/#build-source)
  7. [Translating UniGetUI](#translating-unigetui)
-    - [How does it work (Nerd section)](#how-does-it-work-nerd-section)
     - [Contributing](#contributing)
     - [Rules](#rules)
     - [Supported languages](#supported-languages)
@@ -99,13 +98,13 @@ _You have arrived at the end of the section. [Return to top](#unigetui)_
 # Translating UniGetUI
 Since UniGetUI is an app that wants to reach every single person in the world running Windows 11, on issue [#67](https://github.com/marticliment/UniGetUI/issues/67) it was requested to add this feature. And here we are. On this page you will find useful information about how does the UniGetUI translation program works and how to participate on it, because anyone can contribute here!
 
-You can check the supported languages [here](#supported-languages). If you want to add a new language, drop an e-mail at [marticlilop@gmail.com](mailto:marticlilop@gmail.com)
+You can check the supported languages [here](#supported-languages). Follow the steps below on [Contributing](#contributing)
 
-⚠️ Please, do not create a pull request — follow the instructions below, it's quite easy to translate using Tolgee!
+⚠️ Please, do NOT create a pull request — follow the instructions below, it's quite easy to translate using Tolgee!
 
 ## How does it work
 
-The method UniGetUI uses to translate the UI is based on JSONs, containing a reference sentence and a translated sentence. Every language file codes for a different language, and every language is stored on one single file. If a translation is missing, the program will fallback to English, providing always a readable UI for everyone. Those language files need to be registered to be used, and this is done in [languages.py](https://github.com/marticliment/UniGetUI/blob/main/unigetui/languages.py).
+The method UniGetUI uses to translate the UI is based on JSONs, containing a reference sentence and a translated sentence. Every language file codes for a different language, and every language is stored on one single file. If a translation is missing, the program will fallback to English, providing always a readable UI for everyone.
 
 ## Contributing
 Either if you want to update an already existing language or you want to create a new one, the steps are the same:
@@ -126,7 +125,7 @@ Either if you want to update an already existing language or you want to create 
 5. To make things easier, you can filter the untranslated strings
 ![image](https://user-images.githubusercontent.com/53119851/172664131-a79ed8a5-4c2f-4b2d-823c-bdfb142ec48c.png)
 
-6. You can then start translating. Updated translations are pulled every 24h, so changes should be effective 24/48h after updating translations on Tolgee.
+6. You can then start translating. Updated translations are pulled every 24h, so changes should be effective 24/48h after updating translations on Tolgee (New languages will need a new UniGetUI release in order to be available on the languages list).
 ![image](https://user-images.githubusercontent.com/53119851/172664301-1935d61f-ed16-47e9-98e4-860eab4e13a8.png)
 
 ## Rules
