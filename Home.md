@@ -86,7 +86,7 @@ _You have arrived at the end of the section. [Return to top](#unigetui)_
 
 # Running and building the source code
 
-See our new documentatiojn here: https://marticliment.com/unigetui/help/build-overview/
+See our new documentation here: https://marticliment.com/unigetui/help/build-overview/
 
 <br><br>
 _You have arrived at the end of the section. [Return to top](#unigetui)_
@@ -108,7 +108,7 @@ The method UniGetUI uses to translate the UI is based on JSONs, containing a ref
 
 ## Contributing
 Either if you want to update an already existing language or you want to create a new one, the steps are the same:
-1. Log in or create an account in [https://tolgee.marticliment.com](https://tolgee.marticliment.com/projects/). You can log in with GitHub, if you prefer.
+1. Log in or create an account in [https://tolgee.marticliment.com](https://tolgee.marticliment.com/). You can log in with GitHub, if you prefer.
 
 ![image](https://user-images.githubusercontent.com/53119851/172662695-2842c827-6a03-482a-9264-c17c31382251.png)
 
@@ -116,7 +116,7 @@ Either if you want to update an already existing language or you want to create 
  - The mail you used for registration (If you logged in with GitHub this will be your GitHub's email) 
  - The language(s) where you are willing to contribute.
 
-3. I'll accept you (or not hehehe) and you'll find the UniGetUI project in your [Tolgee Dashboard](https://tolgee.marticliment.com/projects/)
+3. I'll accept you (or not hehehe) and you'll find the UniGetUI project in your [Tolgee Dashboard](https://tolgee.marticliment.com/)
 ![image](https://user-images.githubusercontent.com/53119851/172662758-a5b766d2-81cc-454b-90fb-f3abf6def65e.png)
 
 4. Now select the language you want to translate
