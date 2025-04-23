@@ -110,8 +110,8 @@ The method UniGetUI uses to translate the UI is based on JSONs, containing a ref
 Either if you want to update an already existing language or you want to create a new one, the steps are the same:
 
 1. E-mail me to **marticlilop _(at)_ gmail.com** with the following information: 
- - The mail you used for registration (If you logged in with GitHub this will be your GitHub's email) 
- - The language(s) where you are willing to contribute.
+   - The mail you used for registration (If you logged in with GitHub this will be your GitHub's email) 
+   - The language(s) where you are willing to contribute.
 
 2. I'll send you an invitation URL to the provided email, with which you'll be able to create an account in [https://tolgee.marticliment.com](https://tolgee.marticliment.com/). You can log in with GitHub, if you prefer.
 
